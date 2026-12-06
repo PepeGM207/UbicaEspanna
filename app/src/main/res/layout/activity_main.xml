@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#F4F1EA">
+
+    <TextView
+        android:id="@+id/txtTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="UbicaEspaña"
+        android:textColor="#A83232"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="30dp"/>
+
+    <TextView
+        android:id="@+id/txtDescripcion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pon a prueba tu nivel de geografía nacional"
+        android:textColor="#333333"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:layout_marginBottom="30dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Introduce tu nombre de jugador:"
+        android:textColor="#333333"
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/etNombre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tu nombre..."
+        android:inputType="textPersonName"
+        android:maxLength="20"
+        android:padding="12dp"
+        android:background="#FFFFFF"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnEspana"
+        android:layout_width="match_parent"
+        android:layout_height="110dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/banderaespanna"
+        android:backgroundTint="@null"
+        android:onClick="irModoEspanna"
+        android:text="Jugar: España"
+        android:textColor="#FF0000"
+        android:textSize="20sp"
+        android:textStyle="bold"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnAndalucia"
+        android:layout_width="match_parent"
+        android:layout_height="110dp"
+        android:background="@drawable/banderaandalucia"
+        android:onClick="irModoAndalucia"
+        android:text="Jugar: Andalucía"
+        android:textColor="#007A33"
+        android:textSize="20sp"
+        android:textStyle="bold"/>
+
+</LinearLayout>
+

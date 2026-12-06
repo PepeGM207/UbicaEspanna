@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F1EA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="UBICAESPAÑA"
+            android:textColor="#A83232"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Modo: España"
+            android:textColor="#333333"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:id="@+id/txtJugadorEspana"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Jugador: "
+            android:textColor="#555555"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:layout_marginTop="15dp"/>
+
+        <TextView
+            android:id="@+id/txtProgresoEspana"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:text="Pregunta 1/19       Puntos: 0"
+            android:textColor="#555555"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="¿QUÉ COMUNIDAD ES?"
+            android:textColor="#A83232"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="25dp"/>
+
+        <TextView
+            android:id="@+id/txtPreguntaEspana"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="#FFFFFF"
+            android:gravity="center"
+            android:padding="18dp"
+            android:text="Info"
+            android:textColor="#222222"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/btnHimnoEspana"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="▶ Escuchar himno"
+            android:textAllCaps="false"
+            android:backgroundTint="#A83232"
+            android:textColor="#FFFFFF" />
+
+        <ImageView
+            android:id="@+id/imgComunidadEspana"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:layout_marginTop="12dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="Imagen de la comunidad" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="10dp"
+            android:gravity="center"
+            android:text="LOCALIZA LA COMUNIDAD EN EL MAPA"
+            android:textColor="#A83232"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="320dp"
+            android:background="#FFFFFF">
+
+            <ImageView
+                android:id="@+id/imgMapaEspana"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="Mapa interactivo de las comunidades de España"
+                android:scaleType="fitXY"
+                app:srcCompat="@drawable/mapaespana" />
+
+            <Button
+                android:id="@+id/btnGalicia"
+                android:layout_width="55dp"
+                android:layout_height="58dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="4dp"
+                android:background="@android:color/transparent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <Button
+                android:id="@+id/btnAsturias"
+                android:layout_width="55dp"
+                android:layout_height="26dp"
+                android:layout_marginEnd="2dp"
+                android:layout_marginBottom="5dp"
+                android:background="@android:color/transparent"
+                app:layout_constraintBottom_toTopOf="@+id/btnCastillaLeon"
+                app:layout_constraintEnd_toStartOf="@+id/btnCantabria" />
+
+            <Button
+                android:id="@+id/btnCantabria"
+                android:layout_width="32dp"
+                android:layout_height="22dp"
+                android:layout_marginEnd="9dp"
+                android:layout_marginBottom="3dp"
+                android:background="@android:color/transparent"
+                app:layout_constraintBottom_toTopOf="@+id/btnCastillaLeon"
+                app:layout_constraintEnd_toStartOf="@+id/btnPaisVasco" />
+
+            <Button
+                android:id="@+id/btnPaisVasco"
+                android:layout_width="27dp"
+                android:layout_height="20dp"
+                android:layout_marginTop="16dp"
+                android:background="@android:color/transparent"
+                app:layout_constraintEnd_toStartOf="@+id/btnNavarra"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <Button
+                android:id="@+id/btnNavarra"
+                android:layout_width="26dp"
+                android:layout_height="14dp"
+                android:layout_marginTop="28dp"
+                android:background="@android:color/transparent"
+                app:layout_constraintBottom_toTopOf="@+id/btnCastillaMancha"
+                app:layout_constraintEnd_toStartOf="@+id/btnAragon"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.054" />
+
+            <Button
+                android:id="@+id/btnLaRioja"
+                android:layout_width="29dp"
+                android:layout_height="13dp"
+                android:layout_marginStart="7dp"
+                android:background="@android:color/transparent"
+                app:layout_constraintStart_toEndOf="@+id/btnCastillaLeon"
+                app:layout_constraintTop_toBottomOf="@+id/btnNavarra" />
+
+            <Button
+                android:id="@+id/btnAragon"
+                android:layout_width="48dp"
+                android:layout_height="56dp"
+                android:layout_marginStart="15dp"
+                android:layout_marginBottom="12dp"
+                android:background="@android:color/transparent"
+                app:layout_constraintBottom_toTopOf="@+id/btnValencia"
+                app:layout_constraintStart_toEndOf="@+id/btnLaRioja" />
+
+            <Button
+                android:id="@+id/btnCataluna"
+                android:layout_width="69dp"
+                android:layout_height="57dp"
+                android:layout_marginStart="11dp"
+                android:layout_marginBottom="24dp"
+                android:background="@android:color/transparent"
+                app:layout_constraintBottom_toTopOf="@+id/btnBaleares"
+                app:layout_constraintStart_toEndOf="@+id/btnAragon" />
+
+            <Button
+                android:id="@+id/btnCastillaLeon"
+                android:layout_width="91dp"
+                android:layout_height="60dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginBottom="5dp"
+                android:background="@android:color/transparent"
+                app:layout_constraintBottom_toTopOf="@+id/btnMadrid"
+                app:layout_constraintStart_toEndOf="@+id/btnGalicia" />
+
+            <Button
+                android:id="@+id/btnMadrid"
+                android:layout_width="28dp"
+                android:layout_height="27dp"
+                android:layout_marginStart="23dp"
+                android:layout_marginBottom="4dp"
+                android:background="@android:color/transparent"
+                app:layout_constraintBottom_toTopOf="@+id/btnCastillaMancha"
+                app:layout_constraintStart_toEndOf="@+id/btnExtremadura" />
+
+            <Button
+                android:id="@+id/btnExtremadura"
+                android:layout_width="55dp"
+                android:layout_height="60dp"
+                android:layout_marginStart="52dp"
+                android:layout_marginBottom="13dp"
+                android:background="@android:color/transparent"
+                app:layout_constraintBottom_toTopOf="@+id/btnAndaluciaEsp"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <Button
+                android:id="@+id/btnCastillaMancha"
+                android:layout_width="87dp"
+                android:layout_height="45dp"
+                android:layout_marginStart="13dp"
+                android:layout_marginBottom="5dp"
+                android:background="@android:color/transparent"
+                app:layout_constraintBottom_toTopOf="@+id/btnMurcia"
+                app:layout_constraintStart_toEndOf="@+id/btnExtremadura" />
+
+            <Button
+                android:id="@+id/btnValencia"
+                android:layout_width="41dp"
+                android:layout_height="73dp"
+                android:layout_marginEnd="13dp"
+                android:layout_marginBottom="59dp"
+                android:background="@android:color/transparent"
+                app:layout_constraintBottom_toTopOf="@+id/btnCanarias"
+                app:layout_constraintEnd_toStartOf="@+id/btnBaleares" />
+
+            <Button
+                android:id="@+id/btnMurcia"
+                android:layout_width="26dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="1dp"
+                android:layout_marginBottom="33dp"
+                android:background="@android:color/transparent"
+                app:layout_constraintBottom_toTopOf="@+id/btnCanarias"
+                app:layout_constraintEnd_toStartOf="@+id/btnValencia" />
+
+            <Button
+                android:id="@+id/btnAndaluciaEsp"
+                android:layout_width="124dp"
+                android:layout_height="55dp"
+                android:layout_marginEnd="22dp"
+                android:layout_marginBottom="11dp"
+                android:background="@android:color/transparent"
+                app:layout_constraintBottom_toTopOf="@+id/btnCeuta"
+                app:layout_constraintEnd_toStartOf="@+id/btnMurcia" />
+
+            <Button
+                android:id="@+id/btnCeuta"
+                android:layout_width="34dp"
+                android:layout_height="22dp"
+                android:layout_marginStart="96dp"
+                android:layout_marginBottom="36dp"
+                android:background="@android:color/transparent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <Button
+                android:id="@+id/btnMelilla"
+                android:layout_width="30dp"
+                android:layout_height="24dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginBottom="16dp"
+                android:background="@android:color/transparent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/btnCeuta" />
+
+            <Button
+                android:id="@+id/btnBaleares"
+                android:layout_width="91dp"
+                android:layout_height="54dp"
+                android:layout_marginBottom="76dp"
+                android:background="@android:color/transparent"
+                app:layout_constraintBottom_toTopOf="@+id/btnCanarias"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <Button
+                android:id="@+id/btnCanarias"
+                android:layout_width="153dp"
+                android:layout_height="60dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="8dp"
+                android:background="@android:color/transparent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <TextView
+            android:id="@+id/txtResultadoEspana"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Selecciona una comunidad"
+            android:textColor="#333333"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="15dp"
+            android:layout_marginTop="15dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
